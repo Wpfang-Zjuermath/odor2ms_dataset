@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+title: "Odor2MS Dataset"
+message: "If you use this dataset, please cite the accompanying paper."
+type: dataset
+authors:
+  - family-names: "Fang"
+    given-names: "W. P."
+repository-code: "https://github.com/Wpfang-Zjuermath/odor2ms_dataset"
+abstract: "A benchmark subset for natural-language text-to-MS generation."

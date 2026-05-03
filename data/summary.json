@@ -1,0 +1,38 @@
+{
+  "source": "data/final_unfiltered",
+  "total_rows_before_filter": 3377,
+  "clean_rows": 3147,
+  "excluded_rows": 230,
+  "excluded_ratio": 0.06810778797749482,
+  "ambiguous_unique_texts_detected": 100,
+  "ambiguous_unique_texts_matched": 100,
+  "split_sizes": {
+    "train": 2538,
+    "val": 306,
+    "test": 303
+  },
+  "split_group_counts": {
+    "train": 1126,
+    "val": 141,
+    "test": 141
+  },
+  "thresholds": {
+    "duplicate_ms_cosine": 0.3,
+    "duplicate_peak_f1": 0.3,
+    "semantic_ms_cosine": 0.2,
+    "semantic_peak_f1": 0.2
+  },
+  "reason_counts": {
+    "duplicate_text_low_ms_cosine": 192,
+    "duplicate_text_low_peak_f1": 97,
+    "semantic_pair_low_ms_cosine": 50
+  },
+  "outputs": {
+    "all": "data/final/text_ms_all.jsonl",
+    "all_with_meta": "data/final/text_ms_all_with_meta.jsonl",
+    "excluded_with_meta": "data/final/ambiguous_excluded_with_meta.jsonl",
+    "train": "data/final/train.jsonl",
+    "val": "data/final/val.jsonl",
+    "test": "data/final/test.jsonl"
+  }
+}

@@ -1,0 +1,10 @@
+final/
+final_unfiltered/
+processed/
+tmp/
+
+__pycache__/
+.DS_Store
+
+*.log
+*.tmp
